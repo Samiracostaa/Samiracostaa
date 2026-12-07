@@ -1,6 +1,6 @@
 # 👩‍💻 Samira Costa |**Analista de Dados Júnior**
 
- Olá, eu sou a Samira 👋
+ Olá, me chamo Samira 👋
 
 **Analista de Dados Júnior** na IVECO Group, na área de motores (Powertrain). Transformo dados técnicos e operacionais em relatórios e dashboards que apoiam decisões da engenharia.
 
